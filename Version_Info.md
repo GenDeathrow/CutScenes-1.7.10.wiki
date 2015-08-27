@@ -1,6 +1,6 @@
 **Next Build:** <build>Patch</build> Update
 
-**Current Version:** v<version-1.7.10>0.0.7</version-1.7.10> [![Build Status](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/status.png)](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/latest)
+**Current Version:** v<version-1.7.10>0.0.8</version-1.7.10> [![Build Status](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/status.png)](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/latest)
 
 **Build Date:** <build-date-1.7.10>Thu Jun  4 02:53:27 UTC 2015</build-date-1.7.10>
 

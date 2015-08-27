@@ -5,4 +5,4 @@
 
 
 [downloads-1.7.10]: https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/files/build/libs/CustomCutScene-1.7.10-0.0.8.jar
-[build-1.7.10]: https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/12
+[build-1.7.10]: https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/13
