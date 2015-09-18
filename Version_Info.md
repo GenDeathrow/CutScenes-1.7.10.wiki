@@ -1,4 +1,4 @@
-**Next Build:** <build>Patch</build> Update
+**Next Build:** <build>Minor</build> Update
 
 **Current Version:** v<version-1.7.10>0.0.8</version-1.7.10> [![Build Status](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/status.png)](https://drone.io/github.com/GenDeathrow/CutScenes-1.7.10/latest)
 
