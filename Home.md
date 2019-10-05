@@ -4,4 +4,4 @@ Under Development: Will have a Full Tutorial on this when I finalize some option
 
 I am mostly adding the json options / tutorials here:
 
-<http://minecraft.curseforge.com/mc-mods/235069-custom-cutscenes/pages/custom-cutscenes>
+<https://www.curseforge.com/minecraft/mc-mods/custom-cutscenes-splashscreen/pages/custom-cutscenes>
